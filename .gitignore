@@ -1,0 +1,26 @@
+# PHP
+vendor/
+composer.lock
+composer.phar
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Project specific
+data/remember_tokens.json
